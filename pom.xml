@@ -28,6 +28,11 @@
             <artifactId>groovy</artifactId>
             <version>3.0.24</version>
         </dependency>
+         <dependency>
+             <groupId>com.ibm.icu</groupId>
+             <artifactId>icu4j</artifactId>
+             <version>74.1</version>
+         </dependency>    
     </dependencies>
 
     <build>
