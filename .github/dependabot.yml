@@ -5,5 +5,8 @@ updates:
     schedule:
       interval: "weekly"
     groups:
+      icu4j:
+        patterns: ["com.ibm.icu:*"]
+        update-types: ["major", "minor", "patch"]
       minor-and-patch:
         update-types: ["minor", "patch"]
